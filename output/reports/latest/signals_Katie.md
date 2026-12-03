@@ -1,13 +1,13 @@
-# 今日訊號 — Katie (2026-12-02)
+# 今日訊號 — Katie (2026-12-03)
 
 | 股票 | 名稱 | 在倉 | 收盤 | 動作 | Tier | 倉位上限 | Template | 掛單目標 | 建議買入 | 建議停損 | RSI | 個股趨勢 | 市場Regime | 說明 |
 |------|------|-----|------|------|------|---------|---------|---------|---------|---------|-----|---------|-----------|------|
-| 2330 | 台積電 | — | 2310.0 | HOLD | C | 15% | gap_continuation | — | — | — | 54 | [多頭] | BULL |  |
-| 2303 | 聯電 | — | 92.9 | HOLD | A | 50% | ensemble_dip_vote | TP 153 / SL — | — | — | 43 | [空頭] | BULL |  |
-| 2426 | 鼎元 | — | 65.4 | HOLD | B | 30% | double_pullback | — | — | — | 45 | [空頭] | BULL |  |
-| 1560 | 中砂 | — | 726.0 | HOLD | C | 15% | mean_reversion | — | — | — | 52 | [多頭] | BULL |  |
+| 2330 | 台積電 | — | 2315.0 | HOLD | C | 15% | gap_continuation | — | — | — | 54 | [多頭] | BULL |  |
+| 2303 | 聯電 | — | 94.7 | HOLD | A | 50% | ensemble_dip_vote | TP 153 / SL — | — | — | 45 | [空頭] | BULL |  |
+| 2426 | 鼎元 | — | 69.0 | HOLD | B | 30% | double_pullback | — | — | — | 48 | [多頭] | BULL |  |
+| 1560 | 中砂 | — | 762.0 | HOLD | C | 15% | mean_reversion | — | — | — | 55 | [多頭] | BULL |  |
 | 9940 | 信義 | — | 17.8 | HOLD | F | — | style1_pullback | — | — | — | 37 | [空頭] | BULL |  |
-| 1227 | 佳格 | — | 23.1 | HOLD | F | — | style1_pullback | — | — | — | 20 | [空頭] | BULL |  |
-| 1301 | 台塑 | — | 61.4 | HOLD | A | 50% | gap_continuation | — | — | — | 44 | [多頭] | BULL |  |
-| 2324 | 仁寶 | — | 26.2 | HOLD | C | 15% | simple_dip_buy | TP 32 / SL — | — | — | 35 | [空頭] | BULL |  |
-| 2344 | 華邦電 | — | 114.0 | HOLD | B | 30% | narrow_range_breakout | — | — | — | 45 | [空頭] | BULL |  |
+| 1227 | 佳格 | — | 23.3 | HOLD | F | — | style1_pullback | — | — | — | 24 | [空頭] | BULL |  |
+| 1301 | 台塑 | — | 63.0 | HOLD | A | 50% | gap_continuation | — | — | — | 47 | [多頭] | BULL |  |
+| 2324 | 仁寶 | — | 26.9 | HOLD | C | 15% | simple_dip_buy | TP 32 / SL — | — | — | 39 | [空頭] | BULL |  |
+| 2344 | 華邦電 | — | 120.0 | HOLD | B | 30% | narrow_range_breakout | — | — | — | 48 | [空頭] | BULL |  |
