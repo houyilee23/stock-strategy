@@ -1,13 +1,13 @@
-# 今日訊號 — Katie (2026-12-03)
+# 今日訊號 — Katie (2026-12-04)
 
 | 股票 | 名稱 | 在倉 | 收盤 | 動作 | Tier | 倉位上限 | Template | 掛單目標 | 建議買入 | 建議停損 | RSI | 個股趨勢 | 市場Regime | 說明 |
 |------|------|-----|------|------|------|---------|---------|---------|---------|---------|-----|---------|-----------|------|
-| 2330 | 台積電 | — | 2315.0 | HOLD | C | 15% | gap_continuation | — | — | — | 54 | [多頭] | BULL |  |
-| 2303 | 聯電 | — | 94.7 | HOLD | A | 50% | ensemble_dip_vote | TP 153 / SL — | — | — | 45 | [空頭] | BULL |  |
-| 2426 | 鼎元 | — | 69.0 | HOLD | B | 30% | double_pullback | — | — | — | 48 | [多頭] | BULL |  |
-| 1560 | 中砂 | — | 762.0 | HOLD | C | 15% | mean_reversion | — | — | — | 55 | [多頭] | BULL |  |
-| 9940 | 信義 | — | 17.8 | HOLD | F | — | style1_pullback | — | — | — | 37 | [空頭] | BULL |  |
-| 1227 | 佳格 | — | 23.3 | HOLD | F | — | style1_pullback | — | — | — | 24 | [空頭] | BULL |  |
-| 1301 | 台塑 | — | 63.0 | HOLD | A | 50% | gap_continuation | — | — | — | 47 | [多頭] | BULL |  |
-| 2324 | 仁寶 | — | 26.9 | HOLD | C | 15% | simple_dip_buy | TP 32 / SL — | — | — | 39 | [空頭] | BULL |  |
-| 2344 | 華邦電 | — | 120.0 | HOLD | B | 30% | narrow_range_breakout | — | — | — | 48 | [空頭] | BULL |  |
+| 2330 | 台積電 | — | 2260.0 | HOLD | C | 15% | gap_continuation | — | — | — | 50 | [多頭] | BEAR |  |
+| 2303 | 聯電 | — | 91.5 | HOLD | A | 50% | ensemble_dip_vote | TP 153 / SL — | — | — | 42 | [空頭] | BEAR |  |
+| 2426 | 鼎元 | — | 67.2 | HOLD | B | 30% | double_pullback | — | — | — | 46 | [多頭] | BEAR |  |
+| 1560 | 中砂 | — | 739.0 | HOLD | C | 15% | mean_reversion | — | — | — | 53 | [多頭] | BEAR |  |
+| 9940 | 信義 | — | 17.8 | HOLD | F | — | style1_pullback | — | — | — | 37 | [空頭] | BEAR |  |
+| 1227 | 佳格 | — | 23.6 | HOLD | F | — | style1_pullback | — | — | — | 30 | [空頭] | BEAR |  |
+| 1301 | 台塑 | — | 61.4 | HOLD | A | 50% | gap_continuation | — | — | — | 45 | [多頭] | BEAR |  |
+| 2324 | 仁寶 | — | 26.3 | HOLD | C | 15% | simple_dip_buy | TP 32 / SL — | — | — | 37 | [空頭] | BEAR |  |
+| 2344 | 華邦電 | — | 118.0 | HOLD | B | 30% | narrow_range_breakout | — | — | — | 47 | [空頭] | BEAR |  |
