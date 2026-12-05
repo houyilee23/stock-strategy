@@ -1,0 +1,4 @@
+﻿journal_id,signal_date,logged_at,account,sid,name,template,tier,action,ref_close,limit_price,stop_loss,take_profit,position_pct_max,market_regime,in_position,real_entry,real_shares,reason,status,validated_at,fill_date,fill_price,bars_to_fill,exit_date,exit_price,exit_reason,realized_return,hold_days
+2026-12-04_1809_Takeshi_SELL,2026-12-04,2026-12-05T21:40:28,Takeshi,1809,中釉,vwap_revert,B,SELL,34.0,,,,0.3,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-04_1809_universe_SELL,2026-12-04,2026-12-05T21:44:23,universe,1809,中釉,vwap_revert,B,SELL,34.0,,,,0.3,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-04_2820_universe_SELL,2026-12-04,2026-12-05T21:44:23,universe,2820,華票,monthly_anchor,C,SELL,15.85,,,,0.15,BEAR,False,,0,,pending,,,,,,,,,
