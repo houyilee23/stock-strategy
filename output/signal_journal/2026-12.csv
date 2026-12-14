@@ -1,5 +1,9 @@
 ﻿journal_id,signal_date,logged_at,account,sid,name,template,tier,action,ref_close,limit_price,stop_loss,take_profit,position_pct_max,market_regime,in_position,real_entry,real_shares,reason,status,validated_at,fill_date,fill_price,bars_to_fill,exit_date,exit_price,exit_reason,realized_return,hold_days
-2026-12-04_1809_Takeshi_SELL,2026-12-04,2026-12-05T21:40:28,Takeshi,1809,中釉,vwap_revert,B,SELL,34.0,,,,0.3,BEAR,False,,0,,filled,2026-12-09T21:34:27,2026-12-07,33.0,1,,,,,
-2026-12-04_1809_universe_SELL,2026-12-04,2026-12-05T21:44:23,universe,1809,中釉,vwap_revert,B,SELL,34.0,,,,0.3,BEAR,False,,0,,filled,2026-12-09T21:34:27,2026-12-07,33.0,1,,,,,
-2026-12-04_2820_universe_SELL,2026-12-04,2026-12-05T21:44:23,universe,2820,華票,monthly_anchor,C,SELL,15.85,,,,0.15,BEAR,False,,0,,filled,2026-12-09T21:34:27,2026-12-07,15.9,1,,,,,
-2026-12-09_1102_universe_BUY,2026-12-09,2026-12-09T21:37:56,universe,1102,亞泥,support_bounce,C,BUY,31.8,31.758,,,0.15,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-04_1809_Takeshi_SELL,2026-12-04,2026-12-05T21:40:28,Takeshi,1809,中釉,vwap_revert,B,SELL,34.0,,,,0.3,BEAR,False,,0,,filled,2026-12-09T21:34:27,2026-12-07,33.0,1.0,,,,,
+2026-12-04_1809_universe_SELL,2026-12-04,2026-12-05T21:44:23,universe,1809,中釉,vwap_revert,B,SELL,34.0,,,,0.3,BEAR,False,,0,,filled,2026-12-09T21:34:27,2026-12-07,33.0,1.0,,,,,
+2026-12-04_2820_universe_SELL,2026-12-04,2026-12-05T21:44:23,universe,2820,華票,monthly_anchor,C,SELL,15.85,,,,0.15,BEAR,False,,0,,filled,2026-12-09T21:34:27,2026-12-07,15.9,1.0,,,,,
+2026-12-09_1102_universe_BUY,2026-12-09,2026-12-09T21:37:56,universe,1102,亞泥,support_bounce,C,BUY,31.8,31.758,,,0.15,BEAR,False,,0,,filled,2026-12-15T00:29:47,2026-12-10,31.758,1.0,,,,,
+2026-12-14_1303_Takeshi_SELL,2026-12-14,2026-12-15T00:30:06,Takeshi,1303,南亞,gap_continuation,A,SELL,201.5,,,,0.5,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-14_2891_universe_BUY,2026-12-14,2026-12-15T00:34:30,universe,2891,中信金,ensemble_dip_or_bounce,A,BUY,57.2,57.2,,,0.5,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-14_1303_universe_SELL,2026-12-14,2026-12-15T00:34:30,universe,1303,南亞,gap_continuation,A,SELL,201.5,,,,0.5,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-14_0056_universe_SELL,2026-12-14,2026-12-15T00:34:30,universe,0056,元大高股息,kd_oversold_cross,C,SELL,44.52,,,,0.15,BEAR,False,,0,,pending,,,,,,,,,
