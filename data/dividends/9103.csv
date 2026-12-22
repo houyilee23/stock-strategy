@@ -1,1 +1,4 @@
-﻿
+﻿date,stock_id,year,StockEarningsDistribution,StockStatutorySurplus,StockExDividendTradingDate,TotalEmployeeStockDividend,TotalEmployeeStockDividendAmount,RatioOfEmployeeStockDividendOfTotal,RatioOfEmployeeStockDividend,CashEarningsDistribution,CashStatutorySurplus,CashExDividendTradingDate,CashDividendPaymentDate,TotalEmployeeCashDividend,TotalNumberOfCashCapitalIncrease,CashIncreaseSubscriptionRate,CashIncreaseSubscriptionpRrice,RemunerationOfDirectorsAndSupervisors,ParticipateDistributionOfTotalShares,AnnouncementDate,AnnouncementTime
+2020-09-11,9103,109,0.0,0.0,,0.0,0.0,0.0,0.0,0.251013,0.0,2020-09-09,,0.0,0.0,0.0,0.0,0.0,205531500.0,2020-10-05,
+2021-05-14,9103,110,0.0,0.0,,0.0,0.0,0.0,0.0,1.168686,0.0,2021-05-12,,0.0,0.0,0.0,0.0,0.0,192101500.0,2021-06-04,
+2022-06-16,9103,111,0.0,0.0,,0.0,0.0,0.0,0.0,0.17703,0.0,2022-06-14,,0.0,0.0,0.0,0.0,0.0,205531500.0,2022-07-05,
