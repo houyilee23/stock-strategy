@@ -31,4 +31,4 @@
 2026-12-24_2891_universe_BUY,2026-12-24,2026-12-24T21:46:19,universe,2891,中信金,ensemble_dip_or_bounce,A,BUY,56.4,56.4,,,0.5,BEAR,False,,0,,filled,2026-12-28T21:48:40,2026-12-28,56.4,1.0,,,,,
 2026-12-24_3081_universe_SELL,2026-12-24,2026-12-24T21:46:19,universe,3081,聯亞光電,gap_continuation,B,SELL,1285.0,,,,0.3,BEAR,False,,0,,filled,2026-12-28T21:48:40,2026-12-28,1220.0,1.0,,,,,
 2026-12-24_3036_universe_SELL,2026-12-24,2026-12-24T21:46:19,universe,3036,文曄,ensemble_oversold_vote,A,SELL,214.5,,,,0.5,BEAR,False,,0,,filled,2026-12-28T21:48:40,2026-12-28,210.0,1.0,,,,,
-2026-12-28_2409_universe_SELL,2026-12-28,2026-12-28T21:53:15,universe,2409,友達,ensemble_regime_dip,B,SELL,20.7,,,,0.3,BEAR,False,,0,,pending,,,,,,,,,
+2026-12-28_2409_universe_SELL,2026-12-28,2026-12-28T21:53:15,universe,2409,友達,ensemble_regime_dip,B,SELL,20.7,,,,0.3,BEAR,False,,0,,filled,2026-12-29T21:43:02,2026-12-29,21.05,1,,,,,
