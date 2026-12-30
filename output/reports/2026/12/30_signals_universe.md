@@ -1,0 +1,365 @@
+# 今日訊號 — universe (2026-12-30)
+
+| 股票 | 名稱 | 在倉 | 收盤 | 動作 | Tier | 倉位上限 | Template | 掛單目標 | 建議買入 | 建議停損 | RSI | 個股趨勢 | 市場Regime | 說明 |
+|------|------|-----|------|------|------|---------|---------|---------|---------|---------|-----|---------|-----------|------|
+| 2330 | 台積電 | — | 2175.0 | HOLD | C | 15% | gap_continuation | — | — | — | 52 | [空頭] | BEAR |  |
+| 2454 | 聯發科 | — | 3720.0 | HOLD | B | 30% | monthly_revenue_event | — | — | — | 51 | [多頭] | BEAR |  |
+| 2317 | 鴻海 | — | 225.5 | HOLD | A | 50% | gap_continuation | — | — | — | 53 | [空頭] | BEAR |  |
+| 2303 | 聯電 | — | 84.0 | HOLD | A | 50% | ensemble_dip_vote | TP 153 / SL — | — | — | 43 | [空頭] | BEAR |  |
+| 2308 | 台達電 | — | 1090.0 | BUY | B | 30% | ensemble_dip_or_bounce | 買 1090.0 | — | — | 50 | [空頭] | BEAR |  |
+| 3711 | 日月光投控 | — | 514.0 | HOLD | C | 15% | low_vol_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 2383 | 台光電 | — | 3415.0 | HOLD | B | 30% | donchian_breakout | — | — | — | 44 | [空頭] | BEAR |  |
+| 2345 | 智邦 | — | 1705.0 | HOLD | B | 30% | narrow_range_breakout | — | — | — | 53 | [空頭] | BEAR |  |
+| 3037 | 欣興 | — | 631.0 | HOLD | C | 15% | narrow_range_breakout | — | — | — | 47 | [空頭] | BEAR |  |
+| 3017 | 奇鋐 | — | 2440.0 | HOLD | A | 50% | gap_continuation | — | — | — | 47 | [空頭] | BEAR |  |
+| 6669 | 緯穎 | — | 1650.0 | HOLD | B | 30% | coppock_buy | — | — | — | 53 | [空頭] | BEAR |  |
+| 2360 | 致茂 | — | 940.0 | HOLD | B | 30% | ensemble_dual_momentum | — | — | — | 40 | [空頭] | BEAR |  |
+| 6515 | 穎崴 | — | 2645.0 | HOLD | B | 30% | gap_continuation | — | — | — | 36 | [空頭] | BEAR |  |
+| 2327 | 國巨 | — | 338.5 | HOLD | C | 15% | yearly_high_break | — | — | — | 45 | [空頭] | BEAR |  |
+| 2379 | 瑞昱 | — | 917.0 | HOLD | B | 30% | simple_dip_buy | — | — | — | 72 | [多頭] | BEAR |  |
+| 3034 | 聯詠 | — | 439.5 | HOLD | C | 15% | narrow_range_breakout | — | — | — | 46 | [空頭] | BEAR |  |
+| 3008 | 大立光 | — | 4210.0 | HOLD | C | 15% | mean_reversion | — | — | — | 49 | [空頭] | BEAR |  |
+| 4938 | 和碩 | — | 94.5 | HOLD | C | 15% | roc_reversal | — | — | — | 66 | [多頭] | BEAR |  |
+| 3231 | 緯創 | — | 149.5 | HOLD | C | 15% | three_day_reversal | — | — | — | 46 | [空頭] | BEAR |  |
+| 2474 | 可成 | — | 204.5 | HOLD | C | 15% | simple_dip_buy | — | — | — | 58 | [空頭] | BEAR |  |
+| 2376 | 技嘉 | — | 259.0 | HOLD | C | 15% | momentum_hold | — | — | — | 53 | [空頭] | BEAR |  |
+| 2356 | 英業達 | — | 41.0 | HOLD | C | 15% | simple_dip_buy | TP 61 / SL — | — | — | 45 | [空頭] | BEAR |  |
+| 2353 | 宏碁 | — | 30.6 | HOLD | C | 15% | donchian_breakout | — | — | — | 63 | [空頭] | BEAR |  |
+| 3661 | 世芯-KY | — | 3920.0 | HOLD | A | 50% | ensemble_oversold_vote | — | — | — | 47 | [空頭] | BEAR |  |
+| 2426 | 鼎元 | — | 57.9 | HOLD | B | 30% | double_pullback | — | — | — | 45 | [空頭] | BEAR |  |
+| 1560 | 中砂 | — | 587.0 | HOLD | C | 15% | mean_reversion | — | — | — | 41 | [空頭] | BEAR |  |
+| 2324 | 仁寶 | — | 26.4 | HOLD | C | 15% | simple_dip_buy | TP 32 / SL — | — | — | 50 | [空頭] | BEAR |  |
+| 2344 | 華邦電 | — | 101.5 | HOLD | B | 30% | narrow_range_breakout | — | — | — | 45 | [空頭] | BEAR |  |
+| 6271 | 同欣電 | — | 207.0 | HOLD | C | 15% | narrow_range_breakout | TP 241 / SL 169 | — | — | 52 | [空頭] | BEAR |  |
+| 4958 | 臻鼎-KY | — | 269.5 | HOLD | C | 15% | gap_continuation | — | — | — | 37 | [空頭] | BEAR |  |
+| 2382 | 廣達 | — | 289.0 | HOLD | C | 15% | low_vol_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 2337 | 旺宏 | — | 61.3 | HOLD | C | 15% | low_vol_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 2408 | 南亞科 | — | 283.5 | HOLD | C | 15% | chip_momentum | — | — | — | 42 | [空頭] | BEAR |  |
+| 6770 | 力積電 | — | 47.9 | HOLD | B | 30% | low_vol_pullback | — | — | — | 45 | [空頭] | BEAR |  |
+| 2369 | 菱生 | — | 20.2 | HOLD | C | 15% | low_vol_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 3189 | 景碩 | — | 395.5 | HOLD | B | 30% | chip_momentum | — | — | — | 39 | [空頭] | BEAR |  |
+| 8046 | 南電 | — | 491.0 | HOLD | C | 15% | mean_reversion | — | — | — | 36 | [空頭] | BEAR |  |
+| 5347 | 世界先進 | — | 120.5 | HOLD | C | 15% | vwap_revert | — | — | — | 51 | [空頭] | BEAR |  |
+| 6488 | 環球晶 | — | 571.0 | HOLD | A | 50% | ensemble_triple_confirm | — | — | — | 52 | [空頭] | BEAR |  |
+| 2412 | 中華電 | — | 175.0 | HOLD | B | 30% | trend_confirm_hold | TP 176 / SL 138 | — | — | 66 | [多頭] | BEAR |  |
+| 3045 | 台灣大 | — | 129.0 | HOLD | D | 10% | style1_pullback | — | — | — | 56 | [多頭] | BEAR |  |
+| 4904 | 遠傳 | — | 103.0 | HOLD | C | 15% | momentum_hold | — | — | — | 46 | [多頭] | BEAR |  |
+| 2881 | 富邦金 | — | 128.0 | HOLD | C | 15% | three_white_soldiers | — | — | — | 47 | [多頭] | BEAR |  |
+| 2882 | 國泰金 | — | 94.7 | HOLD | B | 30% | low_vol_pullback | — | — | — | 45 | [空頭] | BEAR |  |
+| 2883 | 開發金 | — | 29.3 | HOLD | C | 15% | mean_reversion | — | — | — | 48 | [多頭] | BEAR |  |
+| 2884 | 玉山金 | — | 36.9 | HOLD | C | 15% | support_bounce | TP 43 / SL 33 | — | — | 36 | [空頭] | BEAR |  |
+| 2885 | 元大金 | — | 59.4 | HOLD | C | 15% | yearly_high_break | — | — | — | 46 | [空頭] | BEAR |  |
+| 2886 | 兆豐金 | — | 43.1 | HOLD | D | 10% | style1_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 2891 | 中信金 | — | 58.3 | HOLD | A | 50% | ensemble_dip_or_bounce | TP 61 / SL 54 | — | — | 44 | [空頭] | BEAR |  |
+| 2892 | 第一金 | — | 32.4 | HOLD | C | 15% | support_bounce | TP 37 / SL 27 | — | — | 29 | [空頭] | BEAR |  |
+| 5880 | 合庫金 | — | 24.4 | HOLD | F | — | style1_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 5871 | 中租-KY | — | 95.3 | HOLD | C | 15% | mean_reversion | — | — | — | 47 | [空頭] | BEAR |  |
+| 1301 | 台塑 | — | 60.2 | HOLD | A | 50% | gap_continuation | — | — | — | 50 | [多頭] | BEAR |  |
+| 1303 | 南亞 | — | 194.0 | HOLD | A | 50% | gap_continuation | — | — | — | 42 | [多頭] | BEAR |  |
+| 1326 | 台化 | — | 63.8 | HOLD | B | 30% | low_vol_pullback | — | — | — | 54 | [多頭] | BEAR |  |
+| 6505 | 台塑化 | — | 82.1 | HOLD | C | 15% | ema_cross | — | — | — | 53 | [多頭] | BEAR |  |
+| 2002 | 中鋼 | — | 17.4 | HOLD | C | 15% | ensemble_oversold_vote | — | — | — | 48 | [空頭] | BEAR |  |
+| 1809 | 中釉 | — | 29.0 | HOLD | B | 30% | vwap_revert | — | — | — | 42 | [空頭] | BEAR |  |
+| 1101 | 台泥 | — | 24.1 | HOLD | F | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 1102 | 亞泥 | — | 31.8 | HOLD | C | 15% | support_bounce | TP 36 / SL 29 | — | — | 36 | [空頭] | BEAR |  |
+| 1227 | 佳格 | — | 22.9 | HOLD | F | — | style1_pullback | — | — | — | 37 | [空頭] | BEAR |  |
+| 1216 | 統一 | — | 78.0 | HOLD | B | 30% | failed_breakdown | — | — | — | 54 | [多頭] | BEAR |  |
+| 9940 | 信義 | — | 17.1 | HOLD | F | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2207 | 和泰車 | — | 570.0 | HOLD | B | 30% | simple_dip_buy | — | — | — | 63 | [多頭] | BEAR |  |
+| 2105 | 正新 | — | 27.9 | HOLD | F | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 9921 | 巨大 | — | 91.0 | HOLD | D | 10% | style1_pullback | — | — | — | 60 | [多頭] | BEAR |  |
+| 9914 | 美利達 | — | 63.6 | HOLD | C | 15% | golden_cross | — | — | — | 57 | [空頭] | BEAR |  |
+| 2912 | 統一超 | — | 203.0 | HOLD | F | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 1402 | 遠東新 | — | 26.1 | HOLD | C | 15% | low_vol_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 1605 | 華新 | — | 29.6 | HOLD | C | 15% | atr_band_breakout | — | — | — | 50 | [空頭] | BEAR |  |
+| 2027 | 大成鋼 | — | 47.5 | HOLD | C | 15% | narrow_range_breakout | TP 49 / SL 40 | — | — | 55 | [多頭] | BEAR |  |
+| 1802 | 台玻 | — | 51.9 | HOLD | S | 100% | low_vol_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 2603 | 長榮 | — | 269.5 | HOLD | C | 15% | gap_down_revert | — | — | — | 61 | [多頭] | BEAR |  |
+| 2615 | 萬海 | — | 108.5 | HOLD | B | 30% | yearly_high_break | — | — | — | 58 | [多頭] | BEAR |  |
+| 2618 | 長榮航 | — | 47.5 | HOLD | C | 15% | keltner_breakout | — | — | — | 57 | [多頭] | BEAR |  |
+| 0050 | 元大台灣50 | — | 91.5 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 0056 | 元大高股息 | — | 45.8 | HOLD | C | 15% | kd_oversold_cross | — | — | — | 46 | [空頭] | BEAR |  |
+| 006208 | 富邦台50 | — | 205.9 | HOLD | B | 30% | ensemble_breakout_vote | — | — | — | 49 | [空頭] | BEAR |  |
+| 00878 | 國泰永續高股息 | — | 28.4 | HOLD | C | 15% | yearly_high_break | — | — | — | 47 | [空頭] | BEAR |  |
+| 00919 | 群益台灣精選高息 | — | 26.4 | HOLD | C | 15% | momentum_hold | — | — | — | 42 | [空頭] | BEAR |  |
+| 00940 | 元大台灣價值高息 | — | 11.6 | HOLD | C | 15% | kd_oversold_cross | — | — | — | 53 | [空頭] | BEAR |  |
+| 00981A | 主動統一台股增長 | — | 20.3 | HOLD | F | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 2458 | 義隆電 | — | 95.5 | HOLD | D | 10% | style1_pullback | — | — | — | 30 | [空頭] | BEAR |  |
+| 3035 | 智原 | — | 189.0 | HOLD | A | 50% | ensemble_dip_vote | — | — | — | 53 | [空頭] | BEAR |  |
+| 3081 | 聯亞光電 | — | 1400.0 | HOLD | B | 30% | gap_continuation | — | — | — | 43 | [空頭] | BEAR |  |
+| 3443 | 創意 | — | 6855.0 | HOLD | S | 100% | mean_reversion | TP 8951 / SL 3033 | — | — | 54 | [多頭] | BEAR |  |
+| 4961 | 天鈺 | — | 184.5 | HOLD | F | — | style1_pullback | — | — | — | 52 | [多頭] | BEAR |  |
+| 5269 | 祥碩 | — | 1180.0 | HOLD | B | 30% | hammer_revert | — | — | — | 48 | [空頭] | BEAR |  |
+| 6116 | 彩晶 | — | 10.8 | HOLD | C | 15% | gap_continuation | — | — | — | 41 | [空頭] | BEAR |  |
+| 6182 | 合晶 | — | 62.1 | HOLD | B | 30% | mean_reversion | — | — | — | 47 | [空頭] | BEAR |  |
+| 6213 | 聯茂 | — | 432.0 | HOLD | C | 15% | low_vol_pullback | TP 779 / SL 219 | — | — | 45 | [多頭] | BEAR |  |
+| 6531 | 愛普 | — | 428.0 | HOLD | C | 15% | low_vol_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 8069 | 元太 | — | 147.0 | HOLD | C | 15% | failed_breakdown | — | — | — | 58 | [空頭] | BEAR |  |
+| 8081 | 致新 | — | 221.0 | HOLD | C | 15% | trend_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 1582 | 信邦 | — | 58.4 | HOLD | C | 15% | keltner_breakout | — | — | — | 50 | [空頭] | BEAR |  |
+| 2059 | 川湖 | — | 6250.0 | HOLD | B | 30% | donchian_breakout | — | — | — | 48 | [空頭] | BEAR |  |
+| 3596 | 智易 | — | 205.5 | HOLD | C | 15% | gap_continuation | — | — | — | 77 | [空頭] | BEAR |  |
+| 5388 | 中磊 | — | 112.5 | HOLD | D | 10% | style1_pullback | — | — | — | 87 | [空頭] | BEAR |  |
+| 6121 | 新普 | — | 288.0 | HOLD | A | 50% | simple_dip_buy | TP 354 / SL — | — | — | 44 | [空頭] | BEAR |  |
+| 6285 | 啟碁 | — | 271.5 | HOLD | A | 50% | simple_dip_buy | — | — | — | 64 | [空頭] | BEAR |  |
+| 8454 | 富邦媒 | — | 233.5 | HOLD | D | 10% | style1_pullback | — | — | — | 60 | [空頭] | BEAR |  |
+| 2409 | 友達 | — | 21.5 | HOLD | B | 30% | ensemble_regime_dip | — | — | — | 40 | [空頭] | BEAR |  |
+| 3481 | 群創 | — | 30.9 | HOLD | C | 15% | deep_dip_long_hold | TP 58 / SL — | — | — | 43 | [空頭] | BEAR |  |
+| 5314 | 世紀 | — | 19.1 | HOLD | C | 15% | chip_momentum | — | — | — | 42 | [空頭] | BEAR |  |
+| 2812 | 台中銀 | — | 15.2 | HOLD | C | 15% | momentum_hold | — | — | — | 39 | [空頭] | BEAR |  |
+| 2823 | 中壽 | — | 30.6 | HOLD | F | — | style1_pullback | — | 30.4~30.8 | 27.2 | 53 | [多頭] | BEAR | 觀察中 RSI=52.9 |
+| 2867 | 三商壽 | — | 9.7 | HOLD | D | 10% | style1_pullback | — | — | — | 60 | [多頭] | BEAR |  |
+| 2887 | 台新金 | — | 31.5 | HOLD | B | 30% | ensemble_dip_vote | TP 43 / SL — | — | — | 43 | [空頭] | BEAR |  |
+| 2888 | 新光金 | — | 11.8 | HOLD | C | 15% | mean_reversion | — | — | — | 58 | [空頭] | BEAR |  |
+| 2890 | 永豐金 | — | 32.5 | HOLD | C | 15% | low_vol_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 5876 | 上海商銀 | — | 49.1 | HOLD | F | — | style1_pullback | — | — | — | 43 | [多頭] | BEAR |  |
+| 1503 | 士電 | — | 177.5 | HOLD | C | 15% | narrow_range_breakout | — | — | — | 59 | [空頭] | BEAR |  |
+| 1504 | 東元 | — | 61.1 | HOLD | D | 10% | style1_pullback | — | — | — | 55 | [空頭] | BEAR |  |
+| 1521 | 大億 | — | 23.7 | HOLD | F | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2049 | 上銀 | — | 386.0 | HOLD | B | 30% | ensemble_dip_vote | — | — | — | 62 | [空頭] | BEAR |  |
+| 2371 | 大同 | — | 25.6 | HOLD | F | — | style1_pullback | — | — | — | 53 | [空頭] | BEAR |  |
+| 9933 | 中鼎工程 | — | 58.0 | HOLD | B | 30% | adx_trending_pullback | — | — | — | 54 | [多頭] | BEAR |  |
+| 2009 | 第一銅 | — | 28.6 | HOLD | C | 15% | vwap_revert | — | — | — | 43 | [空頭] | BEAR |  |
+| 2014 | 中鴻 | — | 12.7 | HOLD | C | 15% | inside_day_breakout | — | — | — | 39 | [空頭] | BEAR |  |
+| 1736 | 喬山 | — | 108.5 | HOLD | B | 30% | mean_reversion | — | — | — | 52 | [空頭] | BEAR |  |
+| 2227 | 裕隆 | — | 35.4 | HOLD | F | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 1234 | 黑松 | — | 31.1 | HOLD | D | 10% | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 1456 | 儒鴻 | — | 14.3 | HOLD | C | 15% | golden_cross | — | — | — | 57 | [多頭] | BEAR |  |
+| 1717 | 長興 | — | 47.4 | HOLD | A | 50% | three_day_reversal | — | — | — | 41 | [空頭] | BEAR |  |
+| 1722 | 台肥 | — | 35.1 | HOLD | D | 10% | style1_pullback | — | — | — | 37 | [空頭] | BEAR |  |
+| 1907 | 永豐餘 | — | 24.2 | HOLD | C | 15% | failed_breakdown | TP 28 / SL 24 | — | — | 41 | [空頭] | BEAR |  |
+| 2723 | 美食-KY | — | 60.9 | HOLD | F | — | style1_pullback | — | — | — | 36 | [空頭] | BEAR |  |
+| 2727 | 王品 | — | 227.0 | HOLD | C | 15% | ensemble_dip_vote | — | — | — | 53 | [空頭] | BEAR |  |
+| 9907 | 統一實 | — | 12.8 | HOLD | B | 30% | simple_dip_buy | TP 14 / SL — | — | — | 45 | [空頭] | BEAR |  |
+| 2606 | 裕民 | — | 71.0 | HOLD | D | 10% | style1_pullback | — | — | — | 59 | [多頭] | BEAR |  |
+| 2609 | 陽明 | — | 62.5 | HOLD | C | 15% | deep_dip_long_hold | — | — | — | 64 | [多頭] | BEAR |  |
+| 4147 | 中裕 | — | 54.7 | HOLD | A | 50% | ensemble_dip_vote | — | — | — | 42 | [空頭] | BEAR |  |
+| 3014 | 聯陽 | — | 148.5 | HOLD | C | 15% | chip_momentum | — | — | — | 73 | [空頭] | BEAR |  |
+| 3036 | 文曄 | — | 207.0 | HOLD | A | 50% | ensemble_oversold_vote | — | — | — | 60 | [空頭] | BEAR |  |
+| 3044 | 健鼎 | — | 500.0 | HOLD | C | 15% | trend_pullback | TP — / SL 408 | — | 407.9 | 57 | [多頭] | BEAR | 持倉中 持109日 |
+| 3105 | 穩懋 | — | 566.0 | HOLD | D | 10% | style1_pullback | — | — | — | 54 | [多頭] | BEAR |  |
+| 3406 | 玉晶光 | — | 694.0 | HOLD | C | 15% | narrow_range_breakout | — | — | — | 47 | [空頭] | BEAR |  |
+| 3454 | 晶睿 | — | 99.4 | HOLD | C | 15% | mean_reversion | — | — | — | 64 | [多頭] | BEAR |  |
+| 3533 | 嘉澤 | — | 1760.0 | HOLD | D | 10% | style1_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 3653 | 健策 | — | 5570.0 | HOLD | B | 30% | gap_continuation | — | — | — | 56 | [多頭] | BEAR |  |
+| 3702 | 大聯大 | — | 88.6 | HOLD | B | 30% | low_vol_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 4915 | 致伸 | — | 46.2 | HOLD | B | 30% | inside_day_breakout | — | — | — | 53 | [空頭] | BEAR |  |
+| 5483 | 中美晶 | — | 161.5 | HOLD | D | 10% | style1_pullback | — | — | — | 59 | [空頭] | BEAR |  |
+| 6191 | 精成科 | — | 74.1 | HOLD | C | 15% | chip_momentum | — | — | — | 51 | [空頭] | BEAR |  |
+| 6491 | 晶碩 | — | 377.0 | HOLD | C | 15% | mean_reversion | TP 426 / SL 348 | — | — | 51 | [多頭] | BEAR |  |
+| 6533 | 晶心科 | — | 253.0 | HOLD | C | 15% | yearly_low_revert | — | — | — | 56 | [多頭] | BEAR |  |
+| 6781 | AES-KY | — | 689.0 | HOLD | A | 50% | simple_dip_buy | TP 1068 / SL — | — | — | 52 | [空頭] | BEAR |  |
+| 2354 | 鴻準 | — | 47.6 | HOLD | C | 15% | three_day_reversal | — | — | — | 48 | [空頭] | BEAR |  |
+| 2451 | 創見 | — | 301.0 | HOLD | B | 30% | support_bounce | — | — | — | 70 | [空頭] | BEAR |  |
+| 2820 | 華票 | — | 15.7 | HOLD | C | 15% | monthly_anchor | — | — | — | 44 | [空頭] | BEAR |  |
+| 2845 | 遠東銀 | — | 11.4 | HOLD | D | 10% | style1_pullback | — | — | — | 32 | [空頭] | BEAR |  |
+| 1314 | 中石化 | — | 6.8 | HOLD | C | 15% | ensemble_oversold_vote | — | — | — | 46 | [空頭] | BEAR |  |
+| 1535 | 中宇 | — | 42.5 | HOLD | D | 10% | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 1789 | 神隆 | — | 17.6 | HOLD | C | 15% | gap_continuation | — | — | — | 45 | [空頭] | BEAR |  |
+| 2015 | 豐興 | — | 60.4 | HOLD | F | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 4763 | 材料-KY | — | 34.1 | HOLD | C | 15% | donchian_breakout | — | — | — | 49 | [空頭] | BEAR |  |
+| 4137 | 麗豐-KY | — | 73.6 | HOLD | F | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 4174 | 浩鼎 | — | 154.5 | HOLD | F | — | style1_pullback | — | — | — | 70 | [多頭] | BEAR |  |
+| 6446 | 藥華藥 | — | 1425.0 | HOLD | D | 10% | style1_pullback | — | — | — | 61 | [多頭] | BEAR |  |
+| 2542 | 興富發 | — | 37.5 | HOLD | C | 15% | simple_dip_buy | TP 42 / SL — | — | — | 45 | [空頭] | BEAR |  |
+| 2722 | 夏都 | — | 18.6 | HOLD | F | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 2492 | 華新科 | — | 221.5 | HOLD | A | 50% | simple_dip_buy | TP 346 / SL — | — | — | 46 | [空頭] | BEAR |  |
+| 2880 | 華南金 | — | 36.0 | HOLD | C | 15% | ensemble_dual_momentum | — | — | — | 35 | [空頭] | BEAR |  |
+| 2855 | 統一證 | — | 48.1 | HOLD | C | 15% | ensemble_dual_momentum | — | — | — | 50 | [多頭] | BEAR |  |
+| 2392 | 正崴 | — | 27.7 | HOLD | F | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 2393 | 億光 | — | 61.5 | HOLD | B | 30% | low_vol_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 2347 | 聯強 | — | 75.1 | HOLD | A | 50% | ensemble_dip_vote | TP 90 / SL — | — | — | 51 | [空頭] | BEAR |  |
+| 5904 | 寶雅 | — | 61.7 | HOLD | D | 10% | style1_pullback | — | — | — | 40 | [空頭] | BEAR |  |
+| 6804 | 大樹 | — | 15.2 | HOLD | F | — | style1_pullback | — | — | — | 55 | [空頭] | BEAR |  |
+| 9941 | 裕融 | — | 68.3 | HOLD | F | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 5522 | 遠雄 | — | 63.6 | HOLD | F | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 6188 | 廣明 | — | 53.5 | HOLD | A | 50% | narrow_range_breakout | — | — | — | 57 | [空頭] | BEAR |  |
+| 1565 | 精華 | — | 80.5 | HOLD | F | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 8016 | 矽創 | — | 264.5 | HOLD | B | 30% | simple_dip_buy | TP 274 / SL — | — | — | 56 | [空頭] | BEAR |  |
+| 6510 | 精測 | — | 1740.0 | HOLD | A | 50% | low_vol_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 4148 | 全宇生技 | — | 33.5 | HOLD | C | 15% | deep_dip_long_hold | — | — | — | 54 | [空頭] | BEAR |  |
+| 3324 | 雙鴻 | — | 814.0 | HOLD | C | 15% | mean_reversion | — | — | — | 44 | [空頭] | BEAR |  |
+| 6526 | 達發 | — | 897.0 | BUY | C | 15% | narrow_range_breakout | 買 926.0 | — | — | 64 | [多頭] | BEAR |  |
+| 8341 | 日友 | — | 72.3 | HOLD | C | 15% | simple_dip_buy | — | — | — | 51 | [空頭] | BEAR |  |
+| 1909 | 榮成 | — | 8.1 | HOLD | F | — | style1_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 9904 | 寶成 | — | 24.3 | HOLD | F | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 2367 | 燿華 | — | 37.0 | HOLD | D | 10% | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 2455 | 全新 | — | 283.0 | HOLD | A | 50% | simple_dip_buy | TP 474 / SL — | — | — | 44 | [空頭] | BEAR |  |
+| 6443 | 元晶 | — | 26.2 | HOLD | C | 15% | chip_momentum | — | — | — | 57 | [空頭] | BEAR |  |
+| 3526 | 凡甲 | — | 216.0 | HOLD | C | 15% | ensemble_dip_vote | TP 225 / SL — | — | — | 55 | [空頭] | BEAR |  |
+| 5536 | 聖暉 | — | 785.0 | HOLD | B | 30% | low_vol_pullback | — | — | — | 62 | [空頭] | BEAR |  |
+| 2328 | 廣宇 | — | 44.1 | HOLD | A | 50% | simple_dip_buy | TP 49 / SL — | — | — | 54 | [空頭] | BEAR |  |
+| 2352 | 佳世達 | — | 27.4 | HOLD | F | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 3227 | 原相 | — | 203.5 | HOLD | C | 15% | gap_continuation | — | — | — | 61 | [空頭] | BEAR |  |
+| 3323 | 加百裕 | — | 22.6 | HOLD | A | 50% | simple_dip_buy | TP 26 / SL — | — | — | 52 | [空頭] | BEAR |  |
+| 5274 | 信驊 | — | 9725.0 | HOLD | S | 100% | chip_momentum | — | — | — | 41 | [空頭] | BEAR |  |
+| 7769 | 鴻勁 | — | 2490.0 | HOLD | A | 50% | low_vol_pullback | — | — | — | 36 | [空頭] | BEAR |  |
+| 00965 | 個人持倉 | — | 25.0 | HOLD | F | — | style1_pullback | — | — | — | 68 | [空頭] | BEAR |  |
+| 00981A | 主動統一台股增長 | — | 20.3 | HOLD | F | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 910322 | 康師傅-DR | — | 28.6 | HOLD | — | — | style1_pullback | — | — | — | 57 | [多頭] | BEAR |  |
+| 2368 | 金像電 | — | 622.0 | HOLD | — | — | style1_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 2301 | 光寶科 | — | 226.0 | HOLD | — | — | style1_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 2357 | 華碩 | — | 800.0 | HOLD | — | — | style1_pullback | — | — | — | 52 | [多頭] | BEAR |  |
+| 2395 | 研華 | — | 805.0 | HOLD | — | — | style1_pullback | — | — | — | 64 | [多頭] | BEAR |  |
+| 3665 | 貿聯-KY | — | 1205.0 | HOLD | — | — | style1_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 2449 | 京元電子 | — | 168.0 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 2313 | 華通 | — | 186.0 | HOLD | — | — | style1_pullback | — | — | — | 48 | [空頭] | BEAR |  |
+| 1590 | 亞德客-KY | — | 1020.0 | HOLD | — | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 1519 | 華城 | — | 650.0 | HOLD | — | — | style1_pullback | — | — | — | 65 | [空頭] | BEAR |  |
+| 2801 | 彰銀 | — | 23.0 | HOLD | — | — | style1_pullback | — | — | — | 29 | [空頭] | BEAR |  |
+| 6415 | 矽力*-KY | — | 318.5 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 2404 | 漢唐 | — | 944.0 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 6239 | 力成 | — | 195.0 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 7750 | 新代 | — | 1555.0 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 6789 | 采鈺 | — | 302.0 | HOLD | — | — | style1_pullback | — | — | — | 45 | [空頭] | BEAR |  |
+| 8210 | 勤誠 | — | 31.2 | HOLD | — | — | style1_pullback | — | — | — | 36 | [空頭] | BEAR |  |
+| 6139 | 亞翔 | — | 620.0 | HOLD | — | — | style1_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 2834 | 臺企銀 | — | 15.4 | HOLD | — | — | style1_pullback | — | — | — | 33 | [空頭] | BEAR |  |
+| 6919 | 康霈* | — | 76.5 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 2633 | 台灣高鐵 | — | 24.9 | HOLD | — | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 6442 | 光聖 | — | 996.0 | HOLD | — | — | style1_pullback | — | — | — | 50 | [空頭] | BEAR |  |
+| 6805 | 富世達 | — | 1325.0 | HOLD | — | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 2610 | 華航 | — | 21.1 | HOLD | — | — | style1_pullback | — | — | — | 48 | [多頭] | BEAR |  |
+| 3706 | 神達 | — | 70.3 | HOLD | — | — | style1_pullback | — | — | — | 58 | [空頭] | BEAR |  |
+| 6257 | 矽格 | — | 131.0 | HOLD | — | — | style1_pullback | — | — | — | 41 | [空頭] | BEAR |  |
+| 8996 | 高力 | — | 71.8 | HOLD | — | — | style1_pullback | — | — | — | 69 | [空頭] | BEAR |  |
+| 2385 | 群光 | — | 103.0 | HOLD | — | — | style1_pullback | — | — | — | 69 | [空頭] | BEAR |  |
+| 2377 | 微星 | — | 126.5 | HOLD | — | — | style1_pullback | — | — | — | 48 | [空頭] | BEAR |  |
+| 2467 | 志聖 | — | 252.0 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 8464 | 億豐 | — | 346.0 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 2838 | 聯邦銀 | — | 17.3 | HOLD | — | — | style1_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 3030 | 德律 | — | 216.5 | HOLD | — | — | style1_pullback | — | — | — | 50 | [空頭] | BEAR |  |
+| 6196 | 帆宣 | — | 311.5 | HOLD | — | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 1476 | 儒鴻 | — | 374.5 | HOLD | — | — | style1_pullback | — | — | — | 47 | [多頭] | BEAR |  |
+| 3532 | 台勝科 | — | 199.0 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 9103 | 美德醫療-DR | — | 5.0 | HOLD | — | — | style1_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 5434 | 崇越 | — | 411.5 | HOLD | — | — | style1_pullback | — | — | — | 45 | [空頭] | BEAR |  |
+| 6691 | 洋基工程 | — | 567.0 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 3006 | 晶豪科 | — | 184.0 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 1513 | 中興電 | — | 145.0 | HOLD | — | — | style1_pullback | — | — | — | 57 | [空頭] | BEAR |  |
+| 3583 | 辛耘 | — | 360.5 | HOLD | — | — | style1_pullback | — | — | — | 41 | [空頭] | BEAR |  |
+| 6944 | 兆聯實業 | — | 601.0 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 3023 | 信邦 | — | 300.5 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 1229 | 聯華 | — | 43.5 | HOLD | — | — | style1_pullback | — | — | — | 72 | [空頭] | BEAR |  |
+| 9910 | 豐泰 | — | 56.2 | HOLD | — | — | style1_pullback | — | — | — | 48 | [空頭] | BEAR |  |
+| 9945 | 潤泰新 | — | 26.6 | HOLD | — | — | style1_pullback | — | — | — | 57 | [多頭] | BEAR |  |
+| 6005 | 群益證 | — | 23.6 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 3167 | 大量 | — | 495.5 | HOLD | — | — | style1_pullback | — | — | — | 40 | [空頭] | BEAR |  |
+| 4919 | 新唐 | — | 116.0 | HOLD | — | — | style1_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 6409 | 旭隼 | — | 757.0 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 3005 | 神基 | — | 126.0 | HOLD | — | — | style1_pullback | — | — | — | 72 | [多頭] | BEAR |  |
+| 6278 | 台表科 | — | 65.1 | HOLD | — | — | style1_pullback | — | — | — | 61 | — | BEAR |  |
+| 4583 | 台灣精銳 | — | 371.0 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 2646 | 星宇航空 | — | 17.1 | HOLD | — | — | style1_pullback | — | — | — | 37 | [空頭] | BEAR |  |
+| 3450 | 聯鈞 | — | 274.5 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 3026 | 禾伸堂 | — | 315.5 | HOLD | — | — | style1_pullback | — | — | — | 38 | [空頭] | BEAR |  |
+| 2486 | 一詮 | — | 123.5 | HOLD | — | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 2441 | 超豐 | — | 93.7 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 6451 | 訊芯-KY | — | 198.5 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 8021 | 尖點 | — | 209.5 | HOLD | — | — | style1_pullback | — | — | — | 38 | [空頭] | BEAR |  |
+| 8150 | 南茂 | — | 61.8 | HOLD | — | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 3563 | 牧德 | — | 438.0 | HOLD | — | — | style1_pullback | — | — | — | 51 | [多頭] | BEAR |  |
+| 2645 | 長榮航太 | — | 169.0 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 6223 | 旺矽 | — | 3060.0 | HOLD | — | — | style1_pullback | — | — | — | 38 | [空頭] | BEAR |  |
+| 8299 | 群聯 | — | 1805.0 | HOLD | — | — | style1_pullback | — | — | — | 60 | [空頭] | BEAR |  |
+| 2637 | 慧洋-KY | — | 92.6 | HOLD | — | — | style1_pullback | — | — | — | 56 | [多頭] | BEAR |  |
+| 2540 | 愛山林 | — | 49.5 | HOLD | — | — | style1_pullback | — | — | — | 67 | [空頭] | BEAR |  |
+| 9105 | 泰金寶-DR | — | 6.1 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 7822 | 倍利科 | — | 456.5 | HOLD | — | — | style1_pullback | — | — | — | 45 | — | BEAR |  |
+| 2889 | 國票金 | — | 13.6 | HOLD | — | — | style1_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 1477 | 聚陽 | — | 282.5 | HOLD | — | — | style1_pullback | — | — | — | 60 | [多頭] | BEAR |  |
+| 2597 | 潤弘 | — | 195.0 | HOLD | — | — | style1_pullback | — | — | — | 52 | [多頭] | BEAR |  |
+| 3042 | 晶技 | — | 125.0 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 1795 | 美時 | — | 108.0 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 3714 | 富采 | — | 70.6 | HOLD | — | — | style1_pullback | — | — | — | 48 | [多頭] | BEAR |  |
+| 9917 | 中保科 | — | 110.5 | HOLD | — | — | style1_pullback | — | — | — | 68 | [空頭] | BEAR |  |
+| 7610 | 聯友金屬-創 | — | 820.0 | HOLD | — | — | style1_pullback | — | — | — | 48 | [空頭] | BEAR |  |
+| 1773 | 勝一 | — | 136.5 | HOLD | — | — | style1_pullback | — | — | — | 48 | [空頭] | BEAR |  |
+| 6472 | 保瑞 | — | 377.0 | HOLD | — | — | style1_pullback | — | — | — | 62 | [空頭] | BEAR |  |
+| 6831 | 邁科 | — | 204.0 | HOLD | — | — | style1_pullback | — | — | — | 37 | [空頭] | BEAR |  |
+| 2481 | 強茂 | — | 88.8 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 2915 | 潤泰全 | — | 48.9 | HOLD | — | — | style1_pullback | — | — | — | 42 | [空頭] | BEAR |  |
+| 7799 | 禾榮科 | — | 476.0 | HOLD | — | — | style1_pullback | — | — | — | 51 | [多頭] | BEAR |  |
+| 8028 | 昇陽半導體 | — | 136.0 | HOLD | — | — | style1_pullback | — | — | — | 40 | [空頭] | BEAR |  |
+| 3715 | 定穎投控 | — | 157.5 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 1319 | 東陽 | — | 75.7 | HOLD | — | — | style1_pullback | — | — | — | 60 | [空頭] | BEAR |  |
+| 2006 | 東和鋼鐵 | — | 91.3 | HOLD | — | — | style1_pullback | — | — | — | 64 | [多頭] | BEAR |  |
+| 1210 | 大成 | — | 52.0 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 6414 | 樺漢 | — | 368.5 | HOLD | — | — | style1_pullback | — | — | — | 61 | [空頭] | BEAR |  |
+| 8112 | 至上 | — | 78.4 | HOLD | — | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 6176 | 瑞儀 | — | 80.4 | HOLD | — | — | style1_pullback | — | — | — | 60 | [空頭] | BEAR |  |
+| 2258 | 鴻華先進-創 | — | 26.0 | HOLD | — | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2206 | 三陽工業 | — | 59.9 | HOLD | — | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2539 | 櫻花建 | — | 28.9 | HOLD | — | — | style1_pullback | — | — | — | 50 | [空頭] | BEAR |  |
+| 4766 | 南寶 | — | 292.0 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 6592 | 和潤企業 | — | 53.4 | HOLD | — | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 6949 | 沛爾生醫-創 | — | 37.1 | HOLD | — | — | style1_pullback | — | — | — | 41 | [空頭] | BEAR |  |
+| 6282 | 康舒 | — | 33.6 | HOLD | — | — | style1_pullback | — | — | — | 50 | [空頭] | BEAR |  |
+| 2634 | 漢翔 | — | 56.1 | HOLD | — | — | style1_pullback | — | — | — | 60 | [空頭] | BEAR |  |
+| 2850 | 新產 | — | 142.0 | HOLD | — | — | style1_pullback | — | — | — | 40 | [空頭] | BEAR |  |
+| 2312 | 金寶 | — | 25.1 | HOLD | — | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 3090 | 日電貿 | — | 122.0 | HOLD | — | — | style1_pullback | — | — | — | 53 | [空頭] | BEAR |  |
+| 2388 | 威盛 | — | 50.5 | HOLD | — | — | style1_pullback | — | — | — | 49 | [空頭] | BEAR |  |
+| 8926 | 台汽電 | — | 56.5 | HOLD | — | — | style1_pullback | — | — | — | 64 | [空頭] | BEAR |  |
+| 1215 | 卜蜂 | — | 108.0 | HOLD | — | — | style1_pullback | — | — | — | 61 | [空頭] | BEAR |  |
+| 5234 | 達興材料 | — | 218.5 | HOLD | — | — | style1_pullback | — | — | — | 48 | [空頭] | BEAR |  |
+| 3019 | 亞光 | — | 125.5 | HOLD | — | — | style1_pullback | — | — | — | 55 | [空頭] | BEAR |  |
+| 6890 | 來億-KY | — | 117.0 | HOLD | — | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2504 | 國產 | — | 33.8 | HOLD | — | — | style1_pullback | — | — | — | 66 | [空頭] | BEAR |  |
+| 2421 | 建準 | — | 128.0 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 2548 | 華固 | — | 106.5 | HOLD | — | — | style1_pullback | — | — | — | 57 | [空頭] | BEAR |  |
+| 3376 | 新日興 | — | 79.3 | HOLD | — | — | style1_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 2211 | 長榮鋼 | — | 79.3 | HOLD | — | — | style1_pullback | — | — | — | 59 | [空頭] | BEAR |  |
+| 2472 | 立隆電 | — | 138.5 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 5469 | 瀚宇博 | — | 70.0 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 6830 | 汎銓 | — | 328.0 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 2498 | 宏達電 | — | 32.1 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 8039 | 台虹 | — | 126.0 | HOLD | — | — | style1_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 6670 | 復盛應用 | — | 291.0 | HOLD | — | — | style1_pullback | — | — | — | 62 | [多頭] | BEAR |  |
+| 4585 | 達明 | — | 247.0 | HOLD | — | — | style1_pullback | — | — | — | 57 | [空頭] | BEAR |  |
+| 9939 | 宏全 | — | 136.0 | HOLD | — | — | style1_pullback | — | — | — | 68 | [空頭] | BEAR |  |
+| 2923 | 鼎固-KY | — | 31.9 | HOLD | — | — | style1_pullback | — | — | — | 56 | [多頭] | BEAR |  |
+| 3413 | 京鼎 | — | 240.5 | HOLD | — | — | style1_pullback | — | — | — | 50 | [空頭] | BEAR |  |
+| 2329 | 華泰 | — | 27.3 | HOLD | — | — | style1_pullback | — | — | — | 38 | [空頭] | BEAR |  |
+| 6412 | 群電 | — | 55.8 | HOLD | — | — | style1_pullback | — | — | — | 56 | [空頭] | BEAR |  |
+| 6274 | 台燿 | — | 553.0 | HOLD | — | — | style1_pullback | — | — | — | 37 | [空頭] | BEAR |  |
+| 6715 | 嘉基 | — | 178.0 | HOLD | — | — | style1_pullback | — | — | — | 28 | [空頭] | BEAR |  |
+| 910861 | 神州-DR | — | 3.8 | HOLD | — | — | style1_pullback | — | — | — | 52 | [空頭] | BEAR |  |
+| 6214 | 精誠 | — | 46.1 | HOLD | — | — | style1_pullback | — | — | — | 59 | [空頭] | BEAR |  |
+| 2072 | 世紀風電 | — | 80.7 | HOLD | — | — | style1_pullback | — | — | — | 48 | — | BEAR |  |
+| 2351 | 順德 | — | 112.0 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 3010 | 華立 | — | 116.5 | HOLD | — | — | style1_pullback | — | — | — | 57 | [空頭] | BEAR |  |
+| 3016 | 嘉晶 | — | 77.7 | HOLD | — | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2363 | 矽統 | — | 41.0 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 8070 | 長華* | — | 39.6 | HOLD | — | — | style1_pullback | — | — | — | 39 | [空頭] | BEAR |  |
+| 1514 | 亞力 | — | 78.8 | HOLD | — | — | style1_pullback | — | — | — | 53 | [空頭] | BEAR |  |
+| 2903 | 遠百 | — | 18.9 | HOLD | — | — | style1_pullback | — | — | — | 34 | [空頭] | BEAR |  |
+| 4576 | 大銀微系統 | — | 303.0 | HOLD | — | — | style1_pullback | — | — | — | 65 | [多頭] | BEAR |  |
+| 8422 | 可寧衛* | — | 22.5 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 8271 | 宇瞻 | — | 151.0 | HOLD | — | — | style1_pullback | — | — | — | 53 | [空頭] | BEAR |  |
+| 2897 | 王道銀行 | — | 9.4 | HOLD | — | — | style1_pullback | — | — | — | 31 | [空頭] | BEAR |  |
+| 2204 | 中華 | — | 47.6 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 2464 | 盟立 | — | 203.5 | HOLD | — | — | style1_pullback | — | — | — | 62 | [多頭] | BEAR |  |
+| 2201 | 裕隆 | — | 23.9 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 3576 | 聯合再生 | — | 14.2 | HOLD | — | — | style1_pullback | — | — | — | 47 | [空頭] | BEAR |  |
+| 8131 | 福懋科 | — | 44.9 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 3673 | TPK-KY | — | 56.2 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 2374 | 佳能 | — | 63.1 | HOLD | — | — | style1_pullback | — | — | — | 61 | [空頭] | BEAR |  |
+| 2851 | 中再保 | — | 48.7 | HOLD | — | — | style1_pullback | — | — | — | 63 | [多頭] | BEAR |  |
+| 3515 | 華擎 | — | 188.5 | HOLD | — | — | style1_pullback | — | — | — | 57 | [空頭] | BEAR |  |
+| 2428 | 興勤 | — | 158.5 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 1409 | 新纖 | — | 21.6 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 7795 | 長廣 | — | 216.0 | HOLD | — | — | style1_pullback | — | — | — | 36 | [空頭] | BEAR |  |
+| 7711 | 永擎 | — | 358.5 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 1711 | 永光 | — | 29.9 | HOLD | — | — | style1_pullback | — | — | — | 44 | [空頭] | BEAR |  |
+| 1609 | 大亞 | — | 28.1 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 6197 | 佳必琪 | — | 200.0 | HOLD | — | — | style1_pullback | — | — | — | 46 | [空頭] | BEAR |  |
+| 00937B | 群益ESG投等債20+ | — | 14.2 | HOLD | — | — | style1_pullback | — | — | — | 45 | [空頭] | BEAR |  |
+| 1808 | 潤隆 | — | 37.3 | HOLD | — | — | style1_pullback | — | — | — | 47 | [多頭] | BEAR |  |
+| 9958 | 世紀鋼 | — | 62.6 | HOLD | — | — | style1_pullback | — | — | — | 51 | [空頭] | BEAR |  |
+| 4722 | 國精化 | — | 27.3 | HOLD | — | — | style1_pullback | — | — | — | 69 | [空頭] | BEAR |  |
+| 2476 | 鉅祥 | — | 83.6 | HOLD | — | — | style1_pullback | — | — | — | 43 | [空頭] | BEAR |  |
+| 2023 | 燁輝 | — | 14.6 | HOLD | — | — | style1_pullback | — | — | — | 68 | [多頭] | BEAR |  |
+| 1231 | 聯華食 | — | 72.2 | HOLD | — | — | style1_pullback | — | — | — | 54 | [空頭] | BEAR |  |
+| 4764 | 雙鍵 | — | 72.6 | HOLD | — | — | style1_pullback | — | — | — | 35 | [空頭] | BEAR |  |
+| 2501 | 國建 | — | 22.6 | HOLD | — | — | style1_pullback | — | — | — | 59 | [空頭] | BEAR |  |
